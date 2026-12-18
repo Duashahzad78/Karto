@@ -1,0 +1,6 @@
+{
+  "name": "Karto",
+  "description": "A fast, multi-category e-commerce marketplace connecting customers, independent sellers, and marketplace owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

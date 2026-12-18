@@ -1,0 +1,1 @@
+{"functions":{"source":"functions"},"firestore":[{"database":"ai-studio-b69e564f-6be9-4fb1-b574-7eda16179c50","rules":"firestore.rules"}],"storage":{"rules":"storage.rules"},"hosting":{"public":"dist","ignore":["firebase.json","**/.*","**/node_modules/**"],"rewrites":[{"source":"**","destination":"/index.html"}]}}
